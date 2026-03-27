@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>我的网站</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      color: #222;
+    }
+
+    header {
+      background: #111;
+      color: white;
+      padding: 20px 40px;
+    }
+
+    nav a {
+      color: white;
+      margin-right: 20px;
+      text-decoration: none;
+    }
+
+    .hero {
+      padding: 80px 40px;
+      text-align: center;
+      background: white;
+    }
+
+    .hero h1 {
+      font-size: 42px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      color: #666;
+      max-width: 700px;
+      margin: 0 auto 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #111;
+      color: white;
+      padding: 12px 24px;
+      border-radius: 8px;
+      text-decoration: none;
+    }
+
+    .section {
+      padding: 60px 40px;
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h2>我的品牌官网</h2>
+    <nav>
+      <a href="#about">关于我们</a>
+      <a href="#services">服务</a>
+      <a href="#contact">联系</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>欢迎来到我的网站</h1>
+    <p>这是你的网站首页。你可以在这里展示品牌、产品、服务内容和联系方式。</p>
+    <a class="btn" href="#contact">立即联系</a>
+  </section>
+
+  <section class="section" id="about">
+    <h2>关于我们</h2>
+    <p>这里写你的公司介绍、品牌故事、主营业务、优势等。</p>
+  </section>
+
+  <section class="section" id="services">
+    <h2>我们的服务</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>服务一</h3>
+        <p>这里写服务介绍。</p>
+      </div>
+      <div class="card">
+        <h3>服务二</h3>
+        <p>这里写服务介绍。</p>
+      </div>
+      <div class="card">
+        <h3>服务三</h3>
+        <p>这里写服务介绍。</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="contact">
+    <h2>联系我们</h2>
+    <p>邮箱：your@email.com</p>
+    <p>电话：123456789</p>
+    <p>地址：这里写你的地址</p>
+  </section>
+
+  <footer>
+    <p>© 2026 我的品牌. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
